@@ -1,0 +1,66 @@
+
+
+body {
+	color: black;
+}
+
+.lviv-title {
+	color: darkblue;
+}
+
+
+#history {
+	color: purple;
+}
+
+
+h1,
+h2,
+h3 {
+	color: darkred;
+}
+
+
+.history p {
+	color: green;
+}
+
+.culture .culture-text p {
+	color: teal;
+}
+
+
+.places > .places-text {
+	color: brown;
+}
+
+img[alt] {
+	color: pink;
+}
+
+.footer.footer-text {
+	color: navy;
+}
+
+
+.container .culture .culture-img img {
+	color: limegreen;
+}
+
+* {
+	color: inherit;
+}
+
+
+.menu-list li {
+	color: gold;
+}
+
+.menu-link {
+	color: darkgreen;
+}
+
+
+section.places {
+	color: crimson;
+}
